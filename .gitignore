@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.idea
+.vscode
+.cursorrules
+.cursor
+CLAUDE.md
+.claude
+tests/playwright/test-artifacts
+**/CLAUDE.local.md
+AGENTS.md

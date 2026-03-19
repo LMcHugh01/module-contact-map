@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <contact>
+            <louismch_contactmap>
+                <map_url>https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d77904.46529601015!2d4.7964469!3d52.3675734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c63fb5949a7755%3A0x6600fd4cb7c0af8d!2sAmsterdam%2C%20Netherlands!5e0!3m2!1sen!2snl!4v1234567890</map_url>
+            </louismch_contactmap>
+        </contact>
+    </default>
+</config>

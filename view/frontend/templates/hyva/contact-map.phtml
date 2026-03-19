@@ -1,0 +1,25 @@
+<?php
+
+declare(strict_types=1);
+
+use Magento\Framework\Escaper;
+use Magento\Framework\View\Element\Template;
+
+/** @var Escaper $escaper */
+/** @var Template $block */
+
+$mapUrl = $block->getMapUrl();
+?>
+
+<section class="contact-map-section">
+    <div class="contact-map-container">
+        <iframe 
+            class="contact-map-iframe"
+            src="<?= $escaper->escapeUrl($mapUrl) ?>" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+<script src="<?= $escaper->escapeUrl($block->getViewFileUrl('Louismch_ContactMap::js/contact-map.js')) ?>" defer="defer"></script>
